@@ -21,8 +21,8 @@ export function Header(page: Page) {
     return (
         < div className="w-5/6" >
             <div className="flex flex-col items-center rounded-2xl border-black border-4 bg-black" style={styling}>
-                <h1 className={lobster.className + " text-6xl font-bold p-5 bg-gradient-to-br from-blue-950 to-black rounded-2xl my-5 border-1 border-black"}>{page.main.projectName}</h1>
-                {DisplayParagraphs(page.main.projectDescription, "bg-gradient-to-br from-blue-950 to-black rounded-md w-fit mx-[50px] mb-5 border-1 border-black", crimsonPro.className + " text-xl items-center text-center w-4/5")}
+                <h1 className={lobster.className + " text-6xl font-bold p-5 bg-gradient-to-br from-blue-900 to-blue-950 rounded-2xl my-5 border-1 border-black"}>{page.main.projectName}</h1>
+                {DisplayParagraphs(page.main.projectDescription, "bg-gradient-to-br from-blue-900 to-blue-950 rounded-md w-fit mx-[50px] mb-5 border-1 border-black", crimsonPro.className + " text-xl items-center text-center w-4/5")}
                 {DispayGameLinks(page)}
             </div>
         </div >

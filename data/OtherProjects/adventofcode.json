@@ -1,0 +1,66 @@
+{
+    "id": 3,
+    "main": {
+        "projectName": "Advent Of Code",
+        "projectDescription": "A collection of mini challenges that have provided the opportunity of learning new efficient coding methods.",
+        "projectLink": "https://github.com/Adrien-Moullec/AdventOfCode-main",
+        "projectImage": ""
+    },
+    "game": {
+        "gameIndex": "",
+        "gameBuild": "",
+        "gameDescription": "",
+        "gameControls": []
+    },
+    "categories": [
+        {
+            "categoryTitle": "About this project",
+            "categoryDescription": "This project is coded in Python. Every time a new challenge is tackled, I learn more about code maintainability and expand my python library collection. Some essential skills I've picked up includes:\n\n- Unit Testing\n- REGEX\n- Multimethods and abstract methods",
+            "categoryStyle": "flipflop",
+            "cards": [
+                {
+                    "cardTitle": "Alien Invader - PlayBuffer sample",
+                    "cardImage": "/AlienInvader/AlienInvaderCoverGame.webp",
+                    "cardDescription": "",
+                    "cardHref": "#",
+                    "cardHrefPage": ""
+                }
+            ]
+        },
+        {
+            "categoryTitle": "",
+            "categoryDescription": "",
+            "categoryStyle": "squarelayout",
+            "cards": [
+                {
+                    "cardTitle": "Start Game",
+                    "cardImage": "/AlienInvader/Start.webp",
+                    "cardDescription": "",
+                    "cardHref": "#",
+                    "cardHrefPage": ""
+                },
+                {
+                    "cardTitle": "Level Loop",
+                    "cardImage": "/AlienInvader/LevelLoop.webp",
+                    "cardDescription": "",
+                    "cardHref": "#",
+                    "cardHrefPage": ""
+                },
+                {
+                    "cardTitle": "Triple Bullet",
+                    "cardImage": "/AlienInvader/TripleBullet.webp",
+                    "cardDescription": "",
+                    "cardHref": "#",
+                    "cardHrefPage": ""
+                },
+                {
+                    "cardTitle": "Player Death",
+                    "cardImage": "/AlienInvader/PlayerDeath.webp",
+                    "cardDescription": "",
+                    "cardHref": "#",
+                    "cardHrefPage": ""
+                }
+            ]
+        }
+    ]
+}
